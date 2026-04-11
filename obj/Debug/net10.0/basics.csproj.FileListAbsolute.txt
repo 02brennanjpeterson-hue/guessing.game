@@ -1,0 +1,15 @@
+/home/vboxuser/learningc#/basics/bin/Debug/net10.0/basics
+/home/vboxuser/learningc#/basics/bin/Debug/net10.0/basics.deps.json
+/home/vboxuser/learningc#/basics/bin/Debug/net10.0/basics.runtimeconfig.json
+/home/vboxuser/learningc#/basics/bin/Debug/net10.0/basics.dll
+/home/vboxuser/learningc#/basics/bin/Debug/net10.0/basics.pdb
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.GeneratedMSBuildEditorConfig.editorconfig
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.AssemblyInfoInputs.cache
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.AssemblyInfo.cs
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.csproj.CoreCompileInputs.cache
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.sourcelink.json
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.dll
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/refint/basics.dll
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.pdb
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.genruntimeconfig.cache
+/home/vboxuser/learningc#/basics/obj/Debug/net10.0/ref/basics.dll
