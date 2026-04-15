@@ -7,7 +7,6 @@
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.AssemblyInfoInputs.cache
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.AssemblyInfo.cs
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.csproj.CoreCompileInputs.cache
-/home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.sourcelink.json
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.dll
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/refint/basics.dll
 /home/vboxuser/learningc#/basics/obj/Debug/net10.0/basics.pdb
